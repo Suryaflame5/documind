@@ -754,3 +754,70 @@ body {
   max-height: 520px;
   white-space: pre-wrap;
 }
+
+
+/* DocuMind product skin — graphite, warm gold, precise data surfaces */
+:root {
+  --bg-app: #090a0c;
+  --bg-sidebar: #0d0f12;
+  --border-color: #292b2f;
+  --text-main: #f4f2ed;
+  --text-muted: #aaa69c;
+  --text-light: #77746d;
+  --primary: #e2ad43;
+  --primary-hover: #f0c66c;
+  --success: #2fbd83;
+  --success-bg: rgba(47,189,131,.10);
+  --warning: #e4ad45;
+  --warning-bg: rgba(228,173,69,.10);
+  --danger: #e36a62;
+  --toolbar-bg: #101318;
+  --card-bg: #111419;
+}
+body { background: var(--bg-app); color: var(--text-main); }
+.app-layout { background: radial-gradient(ellipse at 72% 0%, rgba(190,132,42,.10), transparent 38%), var(--bg-app); }
+.sidebar, .top-header, .extraction-panel, .traceable-footer { background: #0d0f12; border-color: var(--border-color); }
+.brand-logo { background: linear-gradient(145deg,#f0c66c,#a66b1d); color:#17120a; }
+.brand-info .subtext, .model-meta, .field-label { color: var(--text-muted); }
+.nav-item { color:#aaa69c; border-radius:5px; }
+.nav-item:hover { background:#191a1c; color:#fff; }
+.nav-item.active { background:rgba(226,173,67,.12); color:#f0c66c; box-shadow:inset 2px 0 #e2ad43; }
+.badge-count { background:#e2ad43; color:#17120a; }
+.model-badge, .field-group, .field-row, .panel-tabs { background:#111419; border-color:#292b2f; }
+.btn-secondary, .sample-picker-group select, .icon-btn { background:#14171c; color:#eee9df; border:1px solid #34363a; }
+.btn-primary { background:#d9a33b; color:#17120a; }
+.btn-primary:hover { background:#efbd5a; }
+.doc-viewer-panel { background:#090b0e; border-color:#292b2f; }
+.viewer-toolbar { background:#111419; border-color:#292b2f; color:#d2cec5; }
+.viewer-canvas-wrap { background:radial-gradient(ellipse at center,#24201a 0%,#111317 68%); }
+.bbox-rect { border-color:#e2ad43; background:rgba(226,173,67,.10); }
+.bbox-rect:hover, .bbox-rect.active { border-color:#36c58a; background:rgba(54,197,138,.16); box-shadow:0 0 0 1px rgba(54,197,138,.18); }
+.traceable-footer { color:#eee9df; }
+.trace-icon { background:rgba(226,173,67,.12); color:#e2ad43; }
+.panel-tabs { background:#0d0f12; }
+.tab-btn { color:#aaa69c; }
+.tab-btn.active { color:#f0c66c; border-bottom-color:#e2ad43; background:#111419; }
+.trace-banner { background:rgba(226,173,67,.08); border-color:rgba(226,173,67,.25); color:#e8c98c; }
+.field-row:hover { background:#1b1d20; }
+input, select, textarea { color-scheme:dark; }
+:focus-visible { outline:2px solid #f0c66c !important; outline-offset:2px; }
+@media (max-width: 980px) {
+  body { height:auto; min-height:100vh; overflow:auto; }
+  .app-layout { min-height:100vh; height:auto; width:100%; }
+  .sidebar { width:72px; }
+  .brand-info, .sidebar-nav .nav-item:not(.active) { display:none; }
+  .main-content { min-width:0; overflow:visible; }
+  .top-header { height:auto; min-height:70px; padding:14px; flex-wrap:wrap; gap:12px; }
+  .header-right { flex-wrap:wrap; }
+  .workspace-split { flex-direction:column; overflow:visible; }
+  .doc-viewer-panel, .extraction-panel { min-height:520px; flex:auto; }
+}
+@media (max-width: 640px) {
+  .sidebar { display:none; }
+  .doc-title-row { align-items:flex-start; flex-direction:column; gap:6px; }
+  .status-badges { flex-wrap:wrap; }
+  .header-right, .sample-picker-group { width:100%; }
+  .sample-picker-group select { min-width:0; flex:1; }
+  .doc-viewer-panel, .extraction-panel { min-height:420px; }
+  .tab-btn { padding:12px 10px; font-size:12px; }
+}
